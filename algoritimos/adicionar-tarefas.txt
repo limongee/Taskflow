@@ -1,1 +1,7 @@
-
+Iniciar .
+Solicitar o nome da tarefa .
+Verificar se o nome esta vazio .
+Se estiver vazio, apresentar uma mensagem de erro .
+Se nao estiver vazio, adicionar a tarefa a lista .
+Apresentar confirmaçao .terminar 
+Exibir tarefas adicionadas com sucesso.
