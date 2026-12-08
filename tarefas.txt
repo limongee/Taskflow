@@ -1,0 +1,10 @@
+TASKFLOW - LISTA DE TAREFAS
+
+[ ] Criar repositório no GitHub
+[ ] Criar pasta algoritmos
+[ ] Criar algoritmo adicionar-tarefa
+[ ] Criar pasta fluxogramas
+[ ] Criar fluxograma adicionar-tarefa
+[ ] Criar pasta documentacao
+[ ] Criar ficheiro README.md
+[ ] Organizar ficheiros do projeto
