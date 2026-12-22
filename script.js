@@ -27,7 +27,14 @@ function adicionarTarefa() {
 
     novaTarefa.appendChild(checkbox);
     novaTarefa.appendChild(texto);
+const botaoExcluir = document.createElement("button")
+botaoExcluir.textContent = "Excluir"
 
+botaoExcluir.addEventListener("click", function() {
+    novaTarefa.remove()
+})
+
+novaTarefa.appendChild(botaoExcluir)
     lista.appendChild(novaTarefa);
     const botaoExcluir = document.createElement("button");
 botaoExcluir.textContent = "Excluir";
