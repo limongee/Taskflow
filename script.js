@@ -29,6 +29,14 @@ function adicionarTarefa() {
     novaTarefa.appendChild(texto);
 
     lista.appendChild(novaTarefa);
+    const botaoExcluir = document.createElement("button");
+botaoExcluir.textContent = "Excluir";
+
+botaoExcluir.addEventListener("click", function() {
+    novaTarefa.remove();
+});
+
+novaTarefa.appendChild(botaoExcluir);
 
     campo.value = "";
 }
