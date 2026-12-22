@@ -2,7 +2,7 @@ function adicionarTarefa() {
     const campo = document.querySelector("input");
     const lista = document.querySelector("ul");
 
-    const tarefa = campo.value;
+    const tarefa = campo.value.trim();
 
     if (tarefa === "") {
         alert("Digite uma tarefa!");
@@ -10,7 +10,23 @@ function adicionarTarefa() {
     }
 
     const novaTarefa = document.createElement("li");
-    novaTarefa.textContent = tarefa;
+
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+
+    const texto = document.createElement("span");
+    texto.textContent = tarefa;
+
+    checkbox.addEventListener("change", function() {
+        if (checkbox.checked) {
+            texto.style.textDecoration = "line-through";
+        } else {
+            texto.style.textDecoration = "none";
+        }
+    });
+
+    novaTarefa.appendChild(checkbox);
+    novaTarefa.appendChild(texto);
 
     lista.appendChild(novaTarefa);
 
